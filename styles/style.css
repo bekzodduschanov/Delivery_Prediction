@@ -1,0 +1,247 @@
+
+:root {
+    --navy: #142C4B;
+    --navy-light: #244C73;
+    --orange: #F47B20;
+    --background: #F3F6FA;
+    --white: #FFFFFF;
+    --text: #1E293B;
+    --muted: #64748B;
+    --border: #E5EAF1;
+}
+
+.stApp {
+    background-color: var(--background);
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+#MainMenu,
+footer {
+    visibility: hidden;
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(115deg, #142C4B, #244C73);
+    padding: 38px 40px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 24px rgba(20,44,75,.12);
+}
+
+.brand {
+    color: #FFAA65;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: white !important;
+    font-size: 36px !important;
+    font-weight: 800 !important;
+    margin: 0 0 12px 0 !important;
+    line-height: 1.25 !important;
+}
+
+.hero-description {
+    color: #D9E5F3 !important;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin-bottom: 22px;
+}
+
+.hero-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Section headings */
+
+.section-heading {
+    color: #142C4B;
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.section-description {
+    color: #64748B;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+/* Containers and inputs */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: white;
+    border: 1px solid #E5EAF1;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.stSelectbox label,
+.stNumberInput label {
+    color: #334155 !important;
+    font-weight: 600 !important;
+    font-size: 13px !important;
+}
+
+div[data-baseweb="select"] > div,
+div[data-testid="stNumberInput"] input {
+    border-radius: 9px;
+}
+
+/* Buttons */
+
+.stButton > button,
+.stFormSubmitButton > button {
+    background-color: #F47B20 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    height: 48px;
+    font-weight: 700;
+    transition: all .2s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background-color: #D96612 !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+/* Prediction */
+
+.result-card {
+    background: linear-gradient(120deg, #142C4B, #244C73);
+    border-radius: 17px;
+    padding: 28px;
+    color: white;
+    min-height: 195px;
+    box-shadow: 0 6px 20px rgba(20,44,75,.12);
+}
+
+.result-label {
+    color: #D9E5F3;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.result-value {
+    color: #FF9B43;
+    font-size: 48px;
+    font-weight: 800;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.result-note {
+    color: #D9E5F3;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.placeholder-card {
+    background: white;
+    border: 1px dashed #CBD5E1;
+    border-radius: 16px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.placeholder-icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.placeholder-title {
+    color: #142C4B;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.placeholder-text {
+    color: #64748B;
+    font-size: 13px;
+}
+
+/* Process */
+
+.process-card {
+    background: white;
+    border: 1px solid #E5EAF1;
+    border-radius: 14px;
+    padding: 20px;
+    min-height: 145px;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(20,44,75,.04);
+}
+
+.process-number {
+    color: #F47B20;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.process-title {
+    color: #142C4B;
+    font-size: 16px;
+    font-weight: 750;
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+.process-text {
+    color: #64748B;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+.footer {
+    color: #64748B;
+    font-size: 12px;
+    text-align: center;
+    line-height: 1.8;
+    padding: 20px 0;
+}
+
+hr {
+    border-color: #E5EAF1;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 25px 20px;
+    }
+
+    .hero h1 {
+        font-size: 27px !important;
+    }
+
+    .hero-footer {
+        gap: 12px;
+    }
+}

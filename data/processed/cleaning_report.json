@@ -1,0 +1,15 @@
+{
+  "rows_raw": 43739,
+  "dropped_duplicate_orders": 0,
+  "dropped_missing_weather_traffic_time": 91,
+  "dropped_invalid_agent_records": 0,
+  "imputed_agent_rating_median": 54,
+  "fixed_negative_coordinates": 156,
+  "dropped_invalid_coordinates": 3495,
+  "dropped_invalid_target": 0,
+  "rows_clean": 40153,
+  "dropped_unrealistic_distance": 0,
+  "rows_final": 40153,
+  "train_rows": 32122,
+  "test_rows": 8031
+}

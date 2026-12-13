@@ -1,0 +1,105 @@
+{
+  "target": "Delivery_Time",
+  "features": [
+    "Agent_Age",
+    "Agent_Rating",
+    "distance_km",
+    "order_hour",
+    "order_dayofweek",
+    "is_weekend",
+    "pickup_wait_min",
+    "traffic_level",
+    "weather_Sunny",
+    "weather_Cloudy",
+    "weather_Windy",
+    "weather_Fog",
+    "weather_Stormy",
+    "weather_Sandstorms",
+    "vehicle_motorcycle",
+    "vehicle_scooter",
+    "vehicle_van",
+    "vehicle_bicycle",
+    "area_Metropolitan",
+    "area_Urban",
+    "area_Semi-Urban",
+    "area_Other",
+    "category_Apparel",
+    "category_Books",
+    "category_Clothing",
+    "category_Cosmetics",
+    "category_Electronics",
+    "category_Grocery",
+    "category_Home",
+    "category_Jewelry",
+    "category_Kitchen",
+    "category_Outdoors",
+    "category_Pet Supplies",
+    "category_Shoes",
+    "category_Skincare",
+    "category_Snacks",
+    "category_Sports",
+    "category_Toys"
+  ],
+  "numeric_features": [
+    "Agent_Age",
+    "Agent_Rating",
+    "distance_km",
+    "order_hour",
+    "order_dayofweek",
+    "is_weekend",
+    "pickup_wait_min",
+    "traffic_level"
+  ],
+  "traffic_encoding": {
+    "Low": 0,
+    "Medium": 1,
+    "High": 2,
+    "Jam": 3
+  },
+  "one_hot_levels": {
+    "weather": [
+      "Sunny",
+      "Cloudy",
+      "Windy",
+      "Fog",
+      "Stormy",
+      "Sandstorms"
+    ],
+    "vehicle": [
+      "motorcycle",
+      "scooter",
+      "van",
+      "bicycle"
+    ],
+    "area": [
+      "Metropolitan",
+      "Urban",
+      "Semi-Urban",
+      "Other"
+    ],
+    "category": [
+      "Apparel",
+      "Books",
+      "Clothing",
+      "Cosmetics",
+      "Electronics",
+      "Grocery",
+      "Home",
+      "Jewelry",
+      "Kitchen",
+      "Outdoors",
+      "Pet Supplies",
+      "Shoes",
+      "Skincare",
+      "Snacks",
+      "Sports",
+      "Toys"
+    ]
+  },
+  "agent_rating_median": 4.7,
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified_on": "Delivery_Time quintiles"
+  }
+}
